@@ -1,0 +1,33 @@
+{
+  "name": "paradex-averaging-down-bot",
+  "version": "1.0.0",
+  "description": "Advanced averaging down trading bot for Paradex with multi-tier strategy, trailing TP, Google Sheets persistence and Discord notifications",
+  "type": "module",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "tsc && node dist/main.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "keywords": ["paradex", "trading", "bot", "averaging-down", "crypto"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.16.0",
+    "undici": "^6.6.0",
+    "pino": "^8.19.0",
+    "pino-pretty": "^11.0.0",
+    "zod": "^3.22.4",
+    "googleapis": "^133.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.19",
+    "@types/ws": "^8.5.10",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
